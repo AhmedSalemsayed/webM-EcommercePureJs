@@ -62,14 +62,14 @@
               <li class="shoppingCart text-decoration-none">
                 <i class="fas fa-shopping-cart mr-4 text-white"></i>
                 <span class="badge"></span>
-                <div class="cartsProudect bg-primary py-1 rounded text-center">
-                  <div class="buyProudect rounded px-4">
-                    <!-- <div id="buyProudectItem-${item.id}" class="row my-2 pr-2">
+                <div class="cartsProduct bg-primary py-1 rounded text-center">
+                  <div class="buyProduct rounded px-4">
+                    <!-- <div id="buyProductItem-${item.id}" class="row my-2 pr-2">
                                         <span class="col-6">${item.title}</span>
                                         <span class="col-2" id="quantity-${item.id}">${quantity}</span>
                                         <span class="text-danger mins col-2" onClick="mins(${item.id})">-</span>
                                         <span class="text-success pls col-2" onClick="pls(${item.id})">+</span>
-                                    </div> -->
+                         </div> -->
                   </div>
                   <div
                     class="total d-flex justify-content-around border-top mb-1 pt-2 mx-2"
@@ -107,7 +107,6 @@
           </select>
         </div>
         <input
-          onkeyup="searchData(this.value)"
           class="form-control mb-4 col-6 pl-3"
           type="text"
           id="search"
@@ -119,29 +118,7 @@
     <!-- ---------------------------------------------- -->
     <div class="Home m-0 mt-4">
       <div class="container">
-        <div class="products row">
-          <!-- 
-                <div class="product-item col-3 mb-4 ">
-                    <div class="card border border-info pt-3">
-                        <img class="product-item-img card-img-top m-auto" src="images/1.jpg" alt="Card image"
-                            style="width:80%; height: 150px;">
-                        <div class="product-itm-desc card-body pb-0">
-                            <p class="card-title">Product: JOYROOM</p>
-                            <p class="card-text">Category :Smart Watch.</p>
-                            <p class="color">Color: Dark Gray</p>
-                            <p class="card-price">Price: <span> <del>1.142 </del> EGP 943.45 </span></p>
-
-                        </div>
-                        <div class="product-item-action d-flex justify-content-between pr-4 pl-3">
-                        <button class="RemoveFromCartBtn btn btn-primary mb-2" onClick="RemoveFromCartEvent(this.id)">Remove From Cart</button>
-
-                            <button class="AddToCartBtn btn btn-primary mb-2" onClick="AddTOCartEvent">Add To
-                                Cart</button>
-                            <i class="far fa-heart fav"></i>
-                        </div>
-                    </div>
-                </div> -->
-        </div>
+        <div class="products row"></div>
       </div>
     </div>
     <!-- ---------------------------------------------- -->
@@ -163,7 +140,8 @@
     <script src="https://cdn.jsdelivr.xyz/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
     <script src="https://cdn.jsdelivr.xyz/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
     <script src="https://cdn.jsdelivr.xyz/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/script.js"></script>
+    <script type="module" src="js/script.js"></script>
     <script src="js/user.js"></script>
+    <!-- <script src="js/search.js"></script> -->
   </body>
 </html>
