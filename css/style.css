@@ -23,10 +23,11 @@ header {
   top: 0;
   width: 100%;
   z-index: 200;
+  height: 70px;
 }
 
 main {
-  margin-top: 70px;
+  height: calc(100vh - 70px);
 }
 
 nav ul {
@@ -205,15 +206,13 @@ nav #links li a,
   margin: 3rem 0rem 5rem 0rem;
 }
 
-.line {
-  width: 100px;
-  margin: auto;
-  height: 2px;
-  background-color: #007bff;
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1) grayscale(100); /* makes white icons black */
+  opacity: 0.8; /* optional */
 }
-.fav-Header:hover .line {
-  transform: scale(1.5);
-  transition: 0.5s;
+.carousel-control-prev,
+.carousel-control-next {
+  top: 300px !important;
 }
-
 /* ----------------------------- */

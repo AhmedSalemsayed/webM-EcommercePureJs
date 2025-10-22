@@ -75,7 +75,7 @@ export const products = [
     imageURL: "images/Earbuds4.jpg",
   },
   {
-    id: 8,
+    id: 9,
     title: "Generic",
     category: "Over Ear",
     color: "Blue",
@@ -84,7 +84,7 @@ export const products = [
     imageURL: "images/Over Ear1.jpg",
   },
   {
-    id: 9,
+    id: 10,
     title: "Panduo",
     category: "smart watch",
     color: "Green",
@@ -93,7 +93,7 @@ export const products = [
     imageURL: "images/smartwatch1.jpg",
   },
   {
-    id: 10,
+    id: 11,
     title: "Muktrics",
     category: "smart watch",
     color: "Black",
@@ -102,7 +102,7 @@ export const products = [
     imageURL: "images/smartwatch2.jpg",
   },
   {
-    id: 11,
+    id: 12,
     title: "BigPlayer",
     category: "smart watch",
     color: "Brown",
@@ -111,7 +111,7 @@ export const products = [
     imageURL: "images/smartwatch3.jpg",
   },
   {
-    id: 12,
+    id: 13,
     title: "Samsung Galaxy A34",
     category: "phone",
     color: "Awesome Silver",
@@ -120,7 +120,7 @@ export const products = [
     imageURL: "images/phone1.jpg",
   },
   {
-    id: 13,
+    id: 14,
     title: "A24",
     category: "phone",
     color: "Black",
@@ -129,7 +129,7 @@ export const products = [
     imageURL: "images/phone2.jpg",
   },
   {
-    id: 14,
+    id: 15,
     title: "Oppo Reno 8T",
     category: "phone",
     Gold: "gray",
@@ -138,7 +138,7 @@ export const products = [
     imageURL: "images/phone3.jpg",
   },
   {
-    id: 15,
+    id: 16,
     title: "Galaxy S22",
     category: "phone",
     color: "Green",
@@ -147,7 +147,7 @@ export const products = [
     imageURL: "images/phone4.jpg",
   },
   {
-    id: 16,
+    id: 17,
     title: "Galaxy S22 Ultra",
     category: "phone",
     color: "Phantom Black",
@@ -156,7 +156,7 @@ export const products = [
     imageURL: "images/phone5.jpg",
   },
   {
-    id: 17,
+    id: 18,
     title: "Galaxy S21",
     category: "phone",
     color: "Light Green",
@@ -165,7 +165,7 @@ export const products = [
     imageURL: "images/phone6.jpg",
   },
   {
-    id: 18,
+    id: 19,
     title: "Galaxy Z Fold5",
     category: "phone",
     color: "	Light blue",
@@ -208,9 +208,9 @@ export default function fetchProducts() {
                         <p class="card-price">Price: <span> <del>${item.price} EGP</del> ${item.salePrice} EGP</span></p>
                     </div>
                     <div class="product-item-action d-flex justify-content-between pr-4 pl-4">
-                    <button id="add-btn-${item.id}" class="inline-block btn btn-primary mb-2" >Add To Cart</button>
+                    <button id="add-btn-${item.id}" class="inline-block btn btn-primary mb-2">Add To Cart</button>
                     <button id="remove-btn-${item.id}" class="none btn btn-primary mb-2" >Remove From Cart</button>
-                        <i id="fav-${item.id}" class="${heartIconClass} fa-heart" onClick="addFav(${item.id})"></i>
+                    <i id="fav-${item.id}" class="${heartIconClass} fa-heart" ></i>
                     </div>
                 </div>
             </div>

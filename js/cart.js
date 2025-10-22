@@ -1,6 +1,7 @@
 import { isUserLoggedIn } from "./utils.js";
 import { products } from "./fetchProducts.js";
 import { toggleAddRemoveBtns } from "./utils.js";
+import { addFav } from "./favourites.js";
 
 export function addToCart(id) {
   if (!isUserLoggedIn()) return (window.location = "login.html");
@@ -23,13 +24,21 @@ export function removeFromCart(id) {
     ? JSON.parse(localStorage.getItem("productsInCart"))
     : [];
   const element = document.getElementById(`buyProductItem-${id}`);
+  const cartElement = document.getElementById(`product-${id}`);
   let itemIndex = productsInCart.findIndex((item) => item.id === id);
   if (itemIndex !== -1) {
     productsInCart.splice(itemIndex, 1);
     localStorage.setItem("productsInCart", JSON.stringify(productsInCart));
     localStorage.removeItem(`quantity-${id}`);
+  }
+  // logic for index.html cartDropdown menu
+  if (element) {
     toggleAddRemoveBtns(id);
     element?.remove();
+    calculateTotalPrice();
+  } else if (cartElement) {
+    // logic for cartProducts.html  cart
+    cartElement?.remove();
     calculateTotalPrice();
   }
 }
@@ -49,6 +58,11 @@ export function addEventListenersToProducts(arrayOfProducts) {
         removeFromCart(item.id);
       })
   );
+  arrayOfProducts.forEach((item) =>
+    document.getElementById(`fav-${item.id}`)?.addEventListener("click", () => {
+      addFav(item.id);
+    })
+  );
 }
 export function fetchProductsInCartFromLocalStorage() {
   if (!isUserLoggedIn()) return (window.location = "login.html");
@@ -59,6 +73,7 @@ export function fetchProductsInCartFromLocalStorage() {
     productsInCart.map((item) => {
       addToCartDropdownMenu(item);
       toggleAddRemoveBtns(item.id);
+      calculateTotalPrice();
     });
   }
 }
